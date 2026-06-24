@@ -16,9 +16,9 @@ export class Player {
         this.groundedOn = null; // platform object reference (for moving platforms)
 
         // Movement tuning
-        this.walkAccel = 75;
-        this.airAccel = 24;
-        this.maxSpeed = 8.0;
+        this.walkAccel = 98;   // +30%
+        this.airAccel = 31;    // +30%
+        this.maxSpeed = 10.4;  // +30%
         this.friction = 10;
         this.jumpSpeed = 10.0;
         this.gravity = 25;
