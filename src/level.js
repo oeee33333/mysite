@@ -81,7 +81,7 @@ export function buildLevel(scene) {
 
     // Trap 4: Elevator (descends to ground-floor lobby)
     // Ground lobby is at x=0 to line up with the alley.
-    const groundLobbyZ = 72;
+    const groundLobbyZ = 95;
     const alleyStart = new THREE.Vector3(0, 2.2, groundLobbyZ);
     const elevTrap = new TrapElevator(scene, colliders, { x: elevX, y: buildingY, z: elevZ, exitPoint: alleyStart });
     traps.push(elevTrap);
@@ -107,7 +107,7 @@ export function buildLevel(scene) {
     scene.add(lobbyLight);
 
     // Alley floor (long, narrow) — slightly lower than sidewalk to avoid z-fighting
-    const alleyZ = 84;
+    const alleyZ = 107;
     const alleyFloorY = alleyY - 0.2;
     // Connector from lobby doorway to alley
     makeBox(scene, colliders, { x: 0, y: alleyFloorY, z: groundLobbyZ + 8, w: 8, h: 0.6, d: 4, material: MAT.fake });
@@ -123,10 +123,10 @@ export function buildLevel(scene) {
     // SECTION 4: OPEN AREA + PEDESTRIAN CROSSING + GOAL
     // ============================================================
     const openY = alleyY;
-    const crossingZ = 118;
+    const crossingZ = 141;
     // Approach sidewalk — extends directly from the alley to the crossing
     // (same height as alley floor to avoid step clipping)
-    makeBox(scene, colliders, { x: 0, y: openY, z: 100, w: 20, h: 0.6, d: 24, material: MAT.platform });
+    makeBox(scene, colliders, { x: 0, y: openY, z: 123, w: 20, h: 0.6, d: 24, material: MAT.platform });
 
     // Trap 6: Pedestrian crossing with truck
     const crossTrap = new TrapCrossing(scene, colliders, { x: 0, y: openY + 0.3, z: crossingZ });
